@@ -126,3 +126,6 @@ export default function BookmarkList({ initialBookmarks, user }: { initialBookma
                 </div>
             )
             }
+        </div>
+    )
+}
