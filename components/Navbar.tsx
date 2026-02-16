@@ -14,9 +14,9 @@ export default function Navbar({ user }: { user: any }) {
     }
 
     return (
-        <nav className="border-b bg-white shadow-sm">
-            <div className="flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-                <div className="flex items-center gap-2">
+        <nav className="border-b bg-white shadow-sm" suppressHydrationWarning>
+            <div className="flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto" suppressHydrationWarning>
+                <div className="flex items-center gap-2" suppressHydrationWarning>
                     <div className="h-8 w-8 rounded-lg bg-blue-600 flex items-center justify-center">
                         <span className="text-white font-bold text-lg">B</span>
                     </div>

@@ -22,12 +22,12 @@ export default async function DashboardPage() {
         .order('created_at', { ascending: false })
 
     return (
-        <div className="min-h-screen bg-gray-50">
+        <div className="min-h-screen bg-gray-50" suppressHydrationWarning>
             <Navbar user={user} />
 
-            <main className="py-10">
-                <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-                    <div className="mb-8">
+            <main className="py-10" suppressHydrationWarning>
+                <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" suppressHydrationWarning>
+                    <div className="mb-8" suppressHydrationWarning>
                         <h1 className="text-2xl font-bold leading-7 text-gray-900 sm:truncate sm:text-3xl sm:tracking-tight">
                             Dashboard
                         </h1>

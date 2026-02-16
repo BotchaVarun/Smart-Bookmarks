@@ -35,7 +35,7 @@ export default function BookmarkForm({ user }: { user: any }) {
     }
 
     return (
-        <form onSubmit={handleSubmit} className="mb-8 space-y-4 rounded-xl bg-white p-6 shadow-sm border border-gray-100">
+        <form onSubmit={handleSubmit} className="mb-8 space-y-4 rounded-xl bg-white p-6 shadow-sm border border-gray-100" suppressHydrationWarning>
             <h2 className="text-lg font-semibold text-gray-900 mb-4">Add New Bookmark</h2>
             <div className="grid gap-4 sm:grid-cols-2">
                 <div>
